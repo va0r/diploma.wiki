@@ -15,8 +15,8 @@
 
 <p float="left" align="center">
     <img alt="BTCUSDT scatter plot" src="https://github.com/va0r/diploma/blob/master/AnalyticsModule/bitcoin_price.png" width="32%"/>
-    <img alt="ETHUSDT scatter plot" src="AnalyticsModule/ethereum_price.png" width="32%"/>
-    <img alt="ETHUSDT/BTCUSDT linear regression" src="AnalyticsModule/correlation_with_regression.png" width="32%"/>
+    <img alt="ETHUSDT scatter plot" src="https://github.com/va0r/diploma/blob/master/AnalyticsModule/ethereum_price.png" width="32%"/>
+    <img alt="ETHUSDT/BTCUSDT linear regression" src="https://github.com/va0r/diploma/blob/master/AnalyticsModule/correlation_with_regression.png" width="32%"/>
 </p>
 
 Данные графиков состоят из ежедневных значений соответствующих фьючерсов. 
