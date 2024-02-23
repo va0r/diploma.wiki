@@ -14,7 +14,7 @@
 Графики цены криптовалют демонстрируют, что зависимость между BTCUSDT и ETHUSDT существует, и имеет линейный характер.
 
 <p float="left" align="center">
-    <img alt="BTCUSDT scatter plot" src="AnalyticsModule/bitcoin_price.png" width="32%"/>
+    <img alt="BTCUSDT scatter plot" src="[AnalyticsModule/bitcoin_price.png](https://github.com/va0r/diploma/raw/master/AnalyticsModule/bitcoin_price.png)" width="32%"/>
     <img alt="ETHUSDT scatter plot" src="AnalyticsModule/ethereum_price.png" width="32%"/>
     <img alt="ETHUSDT/BTCUSDT linear regression" src="AnalyticsModule/correlation_with_regression.png" width="32%"/>
 </p>
